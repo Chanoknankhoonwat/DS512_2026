@@ -39,19 +39,12 @@
 
 ### ตัวชี้วัดความสำเร็จ (Metrics & KPIs)
 
-Business KPI
 
 • Customer Churn Rate	ลดอัตราการยกเลิกบริการของลูกค้าจากปัจจุบัน 14.55% ให้เหลือ ต่ำกว่า 10%
 
-Business KPI
-
 • Customer Retention Rate	เพิ่มอัตราการรักษาลูกค้าเดิมให้ใช้งานต่อเนื่องจาก 85.45% เป็น มากกว่า 90%
 
-Operational KPI
-
 • First Contact Resolution (FCR)	เพิ่มอัตราการปิดปัญหาลูกค้าให้จบภายใน 1–3 ครั้งแรกที่ติดต่อ Call Center (ลดจำนวนเคสที่ต้องโทรซ้ำถึงครั้งที่ 4)
-
-Analysis Metric
 
 • Segment Churn Rate & Correlation	ใช้อัตราการย้ายค่ายรายกลุ่ม (%) และค่าสหสัมพันธ์ (Correlation) เพื่อระบุปัจจัยเสี่ยงที่มีนัยสำคัญทางสถิติ
 
