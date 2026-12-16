@@ -87,7 +87,6 @@ Analysis Metric
 
 ## 6. ผลการวิเคราะห์ข้อมูลสำคัญ (Key Findings)
 
-จากการวิเคราะห์เชิงสถิติ การหาค่าสหสัมพันธ์ (Correlation Matrix) และกราฟแสดงการกระจายตัวของข้อมูล พบข้อค้นพบสำคัญ 5 ประการ ดังนี้:
 ### 6.1) ภาพรวมความสัมพันธ์ของตัวแปร (Correlation Matrix)
 ![Correlation Matrix](KF1.png)
 **ตัวแปรที่มีความสัมพันธ์เชิงบวก (Positive Correlation)**:
